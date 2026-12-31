@@ -1,0 +1,85 @@
+{
+  "asOf": "2026-12-31",
+  "pin": {
+    "sha256": "2a48b58d21d22e3803eecdbb228bc8c4c6bb66436d8e5b53c4cd581f4b8029a6",
+    "stateRoot": "sha256-4b0616d1758fb35e81c3b929cf88de36616b77905494f8c84ab771df185b99e2"
+  },
+  "principal": "box:reader",
+  "cards": [
+    {
+      "page": "8851423",
+      "objectId": "sha256-2c5a9400bfe4f0aeed55db59e3ecf1fd028f97abdeb1d737d4ba0b4e68e19edb"
+    },
+    {
+      "page": "8853423",
+      "objectId": "sha256-6e7f262b78c8eba7fe025a69d3b85496ad0a5f507c21626eb3abd1bba14427ec"
+    },
+    {
+      "page": "8851751",
+      "objectId": "sha256-2fb02acfd253ccd70b3055b91c510f2db77fc8dd84fe4f084ca4f83508581865"
+    },
+    {
+      "page": "8853642",
+      "objectId": "sha256-64ae1963bf961c6ab11fd5738aa207e00fbdabf6db2e392327fa96001ec43e3f"
+    }
+  ],
+  "trials": [
+    {
+      "name": "11531213-original",
+      "q": "11531213 original deadline",
+      "pages": [
+        "8851423"
+      ]
+    },
+    {
+      "name": "11531213-revision",
+      "q": "11531213 amendment download",
+      "pages": [
+        "8853423"
+      ]
+    },
+    {
+      "name": "11531213-pair",
+      "q": "11531213 deadline",
+      "pages": [
+        "8851423",
+        "8853423"
+      ]
+    },
+    {
+      "name": "11531217-original",
+      "q": "11531217 original deadline",
+      "pages": [
+        "8851751"
+      ]
+    },
+    {
+      "name": "11531217-revision",
+      "q": "11531217 amendment download",
+      "pages": [
+        "8853642"
+      ]
+    },
+    {
+      "name": "11531217-pair",
+      "q": "11531217 deadline",
+      "pages": [
+        "8851751",
+        "8853642"
+      ]
+    },
+    {
+      "name": "both-projects",
+      "q": "amendment download",
+      "pages": [
+        "8853642",
+        "8853423"
+      ]
+    },
+    {
+      "name": "absent",
+      "q": "unlistedformappendix",
+      "pages": []
+    }
+  ]
+}

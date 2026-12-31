@@ -1,0 +1,71 @@
+[
+  {
+    "page": "8851423",
+    "agency": "3.95.15",
+    "case": "11531213",
+    "title": "116年臺南市空污事故應變暨紙錢與判煙智能計畫",
+    "posted": "115-12-14",
+    "date": "115/12/15",
+    "budgetTWD": 14940000,
+    "due": "116/01/14 09:00",
+    "opening": "116/01/14 14:00",
+    "electronicCollection": true,
+    "electronicSubmission": false
+  },
+  {
+    "page": "8853423",
+    "agency": "3.95.15",
+    "case": "11531213",
+    "title": "116年臺南市空污事故應變暨紙錢與判煙智能計畫",
+    "posted": "115-12-24",
+    "date": "115/12/28",
+    "budgetTWD": 14940000,
+    "due": "116/01/14 09:00",
+    "opening": "116/01/14 14:00",
+    "electronicCollection": true,
+    "electronicSubmission": false,
+    "revision": "01",
+    "originalDate": "115/12/15",
+    "filesChanged": true,
+    "items": [
+      "投標須知及補充說明附件切結書1",
+      "採購契約範本附記條款特別聲明附件1使用資通訊產品禁制事項同意書/切結書"
+    ],
+    "refresh": "electronic-collectors",
+    "earlier": "withdraw-quote-or-correct"
+  },
+  {
+    "page": "8851751",
+    "agency": "3.95.15",
+    "case": "11531217",
+    "title": "116年度臺南市固定源有害空氣污染物管制暨許可比對系統計畫",
+    "posted": "115-12-16",
+    "date": "115/12/17",
+    "budgetTWD": 19870000,
+    "due": "116/01/19 09:00",
+    "opening": "116/01/19 14:00",
+    "electronicCollection": true,
+    "electronicSubmission": false
+  },
+  {
+    "page": "8853642",
+    "agency": "3.95.15",
+    "case": "11531217",
+    "title": "116年度臺南市固定源有害空氣污染物管制暨許可比對系統計畫",
+    "posted": "115-12-28",
+    "date": "115/12/29",
+    "budgetTWD": 19870000,
+    "due": "116/01/21 09:00",
+    "opening": "116/01/21 14:00",
+    "electronicCollection": true,
+    "electronicSubmission": false,
+    "revision": "01",
+    "originalDate": "115/12/17",
+    "filesChanged": true,
+    "items": [
+      "工作內容說明書"
+    ],
+    "refresh": "electronic-collectors",
+    "earlier": "withdraw-quote-or-correct"
+  }
+]

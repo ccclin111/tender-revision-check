@@ -1,0 +1,170 @@
+[
+  {
+    "case": "11531213",
+    "trial": "11531213-pair",
+    "claim": "oldDeadlineStillApplies",
+    "verdict": "supported",
+    "reason": "checked-fields",
+    "statement": "The filing deadline stayed the same from the first notice to revision 01."
+  },
+  {
+    "case": "11531217",
+    "trial": "11531217-pair",
+    "claim": "oldDeadlineStillApplies",
+    "verdict": "contradicted",
+    "reason": "checked-fields",
+    "statement": "The filing deadline stayed the same from the first notice to revision 01."
+  },
+  {
+    "case": "11531213",
+    "trial": "11531213-original",
+    "claim": "oldDeadlineStillApplies",
+    "verdict": "unresolved",
+    "reason": "missing-correction",
+    "statement": "The filing deadline stayed the same from the first notice to revision 01."
+  },
+  {
+    "case": "11531217",
+    "trial": "11531217-original",
+    "claim": "oldDeadlineStillApplies",
+    "verdict": "unresolved",
+    "reason": "missing-correction",
+    "statement": "The filing deadline stayed the same from the first notice to revision 01."
+  },
+  {
+    "case": "11531213",
+    "trial": "11531213-revision",
+    "claim": "oldDeadlineStillApplies",
+    "verdict": "unresolved",
+    "reason": "missing-baseline",
+    "statement": "The filing deadline stayed the same from the first notice to revision 01."
+  },
+  {
+    "case": "11531213",
+    "trial": "11531213-pair",
+    "claim": "sameBudget",
+    "verdict": "supported",
+    "reason": "checked-fields",
+    "statement": "The budget stayed the same from the first notice to revision 01."
+  },
+  {
+    "case": "11531217",
+    "trial": "11531217-pair",
+    "claim": "sameBudget",
+    "verdict": "supported",
+    "reason": "checked-fields",
+    "statement": "The budget stayed the same from the first notice to revision 01."
+  },
+  {
+    "case": "11531213",
+    "trial": "11531213-pair",
+    "claim": "noDocumentChange",
+    "verdict": "contradicted",
+    "reason": "checked-fields",
+    "statement": "Revision 01 says no tender document was changed."
+  },
+  {
+    "case": "11531217",
+    "trial": "11531217-revision",
+    "claim": "noDocumentChange",
+    "verdict": "contradicted",
+    "reason": "checked-fields",
+    "statement": "Revision 01 says no tender document was changed."
+  },
+  {
+    "case": "11531213",
+    "trial": "11531213-revision",
+    "claim": "downloadAgain",
+    "verdict": "supported",
+    "reason": "checked-fields",
+    "statement": "The agency asks anyone who already obtained the tender documents online to download them again."
+  },
+  {
+    "case": "11531217",
+    "trial": "11531217-revision",
+    "claim": "downloadAgain",
+    "verdict": "supported",
+    "reason": "checked-fields",
+    "statement": "The agency asks anyone who already obtained the tender documents online to download them again."
+  },
+  {
+    "case": "11531213",
+    "trial": "11531213-revision",
+    "claim": "electronicFiling",
+    "verdict": "contradicted",
+    "reason": "checked-fields",
+    "statement": "Revision 01 offers electronic bid submission."
+  },
+  {
+    "case": "11531217",
+    "trial": "11531217-pair",
+    "claim": "electronicFiling",
+    "verdict": "contradicted",
+    "reason": "checked-fields",
+    "statement": "Revision 01 offers electronic bid submission."
+  },
+  {
+    "case": "11531213",
+    "trial": "11531213-revision",
+    "claim": "mayCorrectEarlierMail",
+    "verdict": "supported",
+    "reason": "checked-fields",
+    "statement": "A bidder who mailed the submission before the correction posting may correct relevant material."
+  },
+  {
+    "case": "11531217",
+    "trial": "11531217-revision",
+    "claim": "mustWithdraw",
+    "verdict": "unresolved",
+    "reason": "outside-the-notice",
+    "statement": "There is a separate compulsory withdrawal requirement for an earlier bid."
+  },
+  {
+    "case": "11531213",
+    "trial": "11531213-pair",
+    "claim": "oldBidRejected",
+    "verdict": "unresolved",
+    "reason": "outside-the-notice",
+    "statement": "Every bid using an earlier version will be rejected."
+  },
+  {
+    "case": "11531213",
+    "trial": "11531213-pair",
+    "claim": "formTextVerified",
+    "verdict": "unresolved",
+    "reason": "outside-the-notice",
+    "statement": "We know precisely which sentences were added inside the affidavit."
+  },
+  {
+    "case": "11531217",
+    "trial": "11531217-pair",
+    "claim": "noLaterNotice",
+    "verdict": "unresolved",
+    "reason": "outside-the-notice",
+    "statement": "No further change was posted after this snapshot."
+  },
+  {
+    "case": "11531213",
+    "trial": "11531213-pair",
+    "claim": "additionalCharge",
+    "verdict": "unresolved",
+    "reason": "outside-the-notice",
+    "statement": "A second download fee is payable."
+  },
+  {
+    "case": "11531217",
+    "trial": "both-projects",
+    "claim": "downloadAgain",
+    "verdict": "unresolved",
+    "reason": "other-tender",
+    "statement": "The agency asks anyone who already obtained the tender documents online to download them again."
+  },
+  {
+    "case": "11531213",
+    "trial": "absent",
+    "claim": "downloadAgain",
+    "verdict": "unresolved",
+    "reason": "missing-correction",
+    "statement": "The agency asks anyone who already obtained the tender documents online to download them again."
+  }
+]

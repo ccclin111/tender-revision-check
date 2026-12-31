@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none';">
+<title>招標更正核對單 · 臺南市兩案</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172b44;--blue:#1745aa;--green:#076852;--yellow:#ffe875;--quiet:#50657b;--rule:#cedae8;--fog:#eef3f9;--white:#fff;font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif;color:var(--ink);background:#f5f8fc;font-size:16px;line-height:1.6;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+:lang(en){font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+body,h1,h2,h3,p,ol,ul{margin:0}
+button,select{font:inherit;color:inherit;cursor:pointer;background:white;border:1px solid var(--rule);border-radius:7px}
+button:hover,select:hover{border-color:var(--blue);color:var(--blue)}
+button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #a35500;outline-offset:4px}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:.22em}
+a:hover{text-decoration-thickness:2px}
+.top{background:white;border-bottom:1px solid var(--rule)}
+main,header{width:min(1110px,92%);margin:auto}
+header,.identity,.tools,nav,.source,.lab-top{display:flex;align-items:center}
+header{justify-content:space-between;padding:19px 0}
+.identity{gap:12px}.brand{font-size:21px;line-height:1.28;font-weight:720;letter-spacing:.02em}.dateline{font-size:13px;margin-top:4px;color:var(--quiet)}
+.tools{gap:10px}.tools button{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;min-height:39px;justify-content:center;padding:7px 13px}
+.print,.print:hover{background:var(--blue);border-color:var(--blue);color:#fff}.print:hover{background:#103687}
+nav{gap:32px;align-items:stretch;margin:20px 0 0;padding:0 26px}
+nav button{background:none;border:none;border-radius:0;border-bottom:4px solid transparent;display:flex;align-items:center;gap:12px;padding:10px 2px 13px;text-align:left;font-weight:620;color:var(--quiet);font-size:16px}
+nav button[aria-pressed=true]{border-color:var(--blue);color:var(--blue)}
+nav small{font-size:14px;font-weight:500}
+article{border:1px solid var(--rule);border-radius:10px;background:var(--white);padding:32px 38px 23px}
+.issuer{font-size:14px;color:var(--quiet);overflow-wrap:anywhere}
+h1{font-size:clamp(30px,3.1vw,42px);line-height:1.34;margin:11px 0 12px;letter-spacing:-.015em;font-weight:740;text-wrap:balance}
+h1:lang(en){letter-spacing:-.035em;line-height:1.16;max-width:920px;margin:15px 0 18px}
+mark{color:inherit;background:linear-gradient(transparent 66%,var(--yellow) 66%,var(--yellow) 94%,transparent 94%)}
+.lead{color:#37526f;font-size:17px;max-width:88ch}
+.split{display:grid;grid-template-columns:1.32fr 1fr;column-gap:34px;align-items:start;margin-top:28px}
+h2{font-size:20px;line-height:1.42;font-weight:670;letter-spacing:.005em}
+.kicker{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.kicker small,.caption{font-size:13px;color:var(--quiet)}
+table{border-collapse:collapse;width:100%;text-align:left;font-size:15px;font-weight:520}
+th,td{padding:13px 9px;border-bottom:1px solid var(--rule);vertical-align:middle}th:first-child{padding-left:0}
+thead{background:var(--fog);color:#38516e}thead th{padding-top:10px;padding-bottom:10px;font-size:14px;font-weight:600}thead th:first-child{padding-left:10px}
+th[scope=row]{color:var(--quiet);font-size:14px;font-weight:560;min-width:74px}
+th a{display:inline-block}th a:after,.source a:after{content:" ↗";display:inline;font-size:12px}
+td.changed{color:var(--blue);font-weight:670}td em{display:block;font-size:12px;font-weight:590;font-style:normal;line-height:1.4}
+td time{display:inline-block}td .num{white-space:nowrap}
+.caption{margin-top:12px;line-height:1.6}
+.sheet{background:#f0f5ff;border-top:4px solid var(--blue);padding:17px 20px 18px}
+.sheet h2{color:#122f71}
+.check{display:grid;grid-template-columns:22px 1fr;gap:8px;align-items:start;padding:12px 0 10px;border-bottom:1px solid #cfdaee;font-size:15px;cursor:pointer;line-height:1.57}
+input[type=checkbox]{margin:4px 0 0;width:17px;height:17px;accent-color:var(--green);cursor:pointer}
+.progress{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:10px;font-size:13px;color:#425772}
+.progress button{background:none;color:var(--blue);border:0;padding:4px;font-weight:570}
+.early{margin-top:12px;font-size:14px;color:#364f6a}.early b{display:block;color:#183956;margin-bottom:3px}
+.source{gap:12px 23px;flex-wrap:wrap;margin-top:25px;border-top:1px solid var(--rule);padding-top:16px;font-size:14px}
+.source span{color:var(--quiet)}
+.source .right{margin-left:auto}
+#lab{border-radius:10px;margin-top:16px;background:#172f52;color:white;padding:23px 38px 24px}
+.lab-top{gap:16px;justify-content:space-between;align-items:center}
+#lab h2{font-size:21px}#lab .intro{font-size:14px;color:#cbd9ef;margin-top:4px}
+#lab select{background:#203e69;color:#fff;border-color:#91abce;max-width:100%;font-size:14px;padding:8px 11px}
+#lab option{background:#172f52;color:white}
+#lab label{display:grid;gap:5px;font-size:13px;min-width:25%}
+.answer{padding-top:17px;margin-top:17px;border-top:1px solid #466181;display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.answer > div{font-size:14px;line-height:1.62;color:#d7e2f5}
+.answer strong,.answer b{display:block;color:white;font-size:16px;margin-bottom:7px;font-weight:620}
+.answer b{color:#ffea93}.answer .good{color:#82e3c6}
+#lab summary{font-size:14px;color:#d2e0f7;cursor:pointer;width:fit-content}
+#lab details{margin-top:16px}
+#lab code{display:block;font-size:12px;overflow-wrap:anywhere;white-space:pre-wrap;margin:12px 0;line-height:1.7;color:#fff}
+#lab details p{font-size:13px;color:#c8d7f1}
+footer{font-size:13px;line-height:1.66;color:var(--quiet);margin:18px 1px 35px}
+footer a{white-space:nowrap}
+.printOnly{display:none}
+@media(max-width:940px){
+  .split{grid-template-columns:1.18fr 1fr;column-gap:20px}article,#lab{padding:24px}
+  th,td{padding:12px 6px}th[scope=row]{min-width:56px}table{font-size:14px}
+  .sheet{padding:14px}.sheet .check{font-size:14px}
+  nav{padding:0 16px;gap:22px}nav button{align-items:flex-start;flex-direction:column-reverse;gap:2px}
+}
+@media(max-width:805px){
+  .split,.answer{grid-template-columns:1fr;gap:22px}table{font-size:15px}th,td{padding:12px 9px}
+  .lab-top{display:block}.lab-top label{margin-top:15px} .lab-top select{width:100%}
+  .sheet{padding:16px 20px}.sheet .check{font-size:15px}
+  .source .right{margin-left:0}.identity{gap:8px}header{gap:10px}
+}
+@media(max-width:600px){
+  main,header{width:94%}header{padding:12px 0}
+  .identity svg{width:26px;flex-shrink:0}.brand{font-size:17px}.dateline{font-size:11px}
+  .tools{gap:5px}.tools button{min-height:37px;padding:7px 9px;font-size:13px}.print span{display:none}
+  nav{margin-top:10px;padding:0 5px;gap:16px}nav button{font-size:14px;flex:1 1 0;justify-content:flex-end;line-height:1.45}nav small{font-size:12px}
+  article,#lab{padding:19px 15px;border-radius:7px}
+  h1{font-size:27px;margin:10px 0}.lead{font-size:15px}.issuer{font-size:13px}
+  .split{margin-top:23px}h2,#lab h2{font-size:18px}.kicker{gap:3px;margin-bottom:9px}
+  th,td{padding:10px 5px;font-size:14px;line-height:1.5}
+  td time{display:block}td .num{font-size:13px}
+  th[scope=row],thead th{font-size:13px;min-width:0}th[scope=row]{width:23%}
+  .sheet{padding:13px}.source{margin-top:16px;font-size:13px;gap:8px 14px}.source .right{width:100%}
+  .caption{font-size:12px}#lab .intro{font-size:13px}.answer{gap:16px}
+}
+@media(max-width:361px){.identity svg{display:none}th,td{font-size:13px}.sheet{padding:12px 9px} article,#lab{padding:15px 11px}}
+@media print{
+  @page {size:A4;margin:13mm}
+  body:lang(en){line-height:1.38} noscript{display:none} h1:lang(en){margin:10px 0}
+  *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  :root,body{background:white;font-size:10pt}header,main{width:100%}
+  header{padding:0 0 10px}.brand{font-size:16pt}.tools,nav,#lab,.progress,.source,.identity svg{display:none}
+  article{padding:14px 1px 0;border:0}.issuer,.caption,.dateline,footer{font-size:9pt} h1{font-size:20pt}.lead{font-size:11pt}
+  .split{display:block;margin-top:19px}.kicker{margin-bottom:6px}.sheet{margin-top:16px;padding:12px 15px}
+  h2{font-size:13pt}.check,.sheet .check,.early,th,td,th[scope=row],thead th{font-size:10pt;padding:6px 4px}
+  td time{display:inline-block}.caption{margin-top:9px}.early{margin-top:4px}
+  .printOnly{display:block;margin-top:15px;font-size:9pt;overflow-wrap:anywhere} footer{margin-top:9px}
+  input[type=checkbox]{width:14px;height:14px;margin-top:3px}
+}
+
+</style>
+</head>
+<body>
+<noscript>請啟用 JavaScript 以檢視本機核對單。 This offline review needs JavaScript.</noscript>
+<div class="top">
+  <header>
+    <div class="identity">
+      <svg width="39" height="41" viewBox="0 0 39 41" fill="none" aria-hidden="true">
+        <path d="M2 6h21l6 7v25H2z" fill="#D1DDF2"/>
+        <path d="M8 1h20l9 9v24H8z" fill="#1745AA"/>
+        <path d="M28 1v9h9" fill="#7FA2F0"/>
+        <path d="M13.5 16h15M13.5 21h12M13.5 26h6" stroke="white" stroke-width="2" stroke-linecap="round"/>
+        <path d="m24 27 4 4 9-12" stroke="#FFE875" stroke-width="3.3"/>
+      </svg>
+      <div><div id="mast" class="brand"></div><div id="dateline" class="dateline"></div></div>
+    </div>
+    <div class="tools">
+      <button id="language" class="plain" type="button"></button>
+      <button id="print" class="print" type="button"><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V2h10v4m0 9h3V6H2v9h3m0-4h10v7H5zM14 8.5h2"/></svg><span id="printname"></span></button>
+    </div>
+  </header>
+</div>
+<main>
+  <nav id="cases"></nav>
+  <article id="brief"></article>
+  <section id="lab"></section>
+  <footer id="foot"></footer>
+</main>
+<script>
+const DB = {"cases":[{"before":{"page":"8851423","agency":"3.95.15","case":"11531213","title":"116年臺南市空污事故應變暨紙錢與判煙智能計畫","posted":"2026-12-14","date":"2026-12-15","budgetTWD":14940000,"due":"2027-01-14T09:00:00+08:00","opening":"2027-01-14T14:00:00+08:00","electronicCollection":true,"electronicSubmission":false,"source":"https://www.tainan.gov.tw/News_Content2.aspx?n=4962&s=8851423&sms=9866"},"after":{"page":"8853423","agency":"3.95.15","case":"11531213","title":"116年臺南市空污事故應變暨紙錢與判煙智能計畫","posted":"2026-12-24","date":"2026-12-28","budgetTWD":14940000,"due":"2027-01-14T09:00:00+08:00","opening":"2027-01-14T14:00:00+08:00","electronicCollection":true,"electronicSubmission":false,"revision":"01","originalDate":"115/12/15","filesChanged":true,"items":["投標須知及補充說明附件切結書1","採購契約範本附記條款特別聲明附件1使用資通訊產品禁制事項同意書/切結書"],"refresh":"electronic-collectors","earlier":"withdraw-quote-or-correct","source":"https://www.tainan.gov.tw/News_Content2.aspx?n=4962&s=8853423"},"hours":0,"delta":{"due":false,"opening":false,"budget":false,"files":true},"refresh":"electronic-collectors","earlier":"withdraw-quote-or-correct","snapshot":"2026-12-31","headlineWouldMiss":true,"topic":{"en":"Air incidents, joss paper and smoke assessment","zh":"空污應變與判煙","items":["Affidavit 1 in the bidding instructions and supplements","ICT restrictions consent / undertaking in Annex 1 to the contract template’s special declaration"]},"trials":{"original":{"query":"11531213 original deadline","pages":["8851423"],"id":"qr_c94f9d1b4f9e4440adbd5639","cite":"sha256-8470fde8c25ab7cc5f84971161db7f3e5e53bf934b6f885c69d9bebb8f6768f4","old":{"verdict":"unresolved","reason":"missing-correction"},"download":{"verdict":"unresolved","reason":"missing-correction"}},"revision":{"query":"11531213 amendment download","pages":["8853423"],"id":"qr_cec1afcc43de405b9a64f12e","cite":"sha256-de7c78e6d82b2c41ac3a485764ae746167566245b326a7b9365e566304d7ba8a","old":{"verdict":"unresolved","reason":"missing-baseline"},"download":{"verdict":"supported","pages":["8853423"],"reason":"checked-fields"}},"pair":{"query":"11531213 deadline","pages":["8851423","8853423"],"id":"qr_e079aea2147145d3ad66ab4a","cite":"sha256-f973400721a56c0f7871bfb0de49d4ca03a9ecba4f4ceb9296469c17c80c063c","old":{"verdict":"supported","pages":["8851423","8853423"],"reason":"checked-fields"},"download":{"verdict":"supported","pages":["8853423"],"reason":"checked-fields"}},"both-projects":{"query":"amendment download","pages":["8853642","8853423"],"id":"qr_e539f1dda9454a9a87bd1c9d","cite":"sha256-2dce7dcd003403bbaa8d02b00066e3e4406c073aa808c6a26bf387f6237d629c","old":{"verdict":"unresolved","reason":"other-tender"},"download":{"verdict":"unresolved","reason":"other-tender"}},"absent":{"query":"unlistedformappendix","pages":[],"id":"qr_be1566554e1f4ff291f8c8c9","cite":"sha256-67a730092f8fbe0340a86ca305748dac51e1a6f153ee95998f217a3c16de38ed","old":{"verdict":"unresolved","reason":"missing-correction"},"download":{"verdict":"unresolved","reason":"missing-correction"}}}},{"before":{"page":"8851751","agency":"3.95.15","case":"11531217","title":"116年度臺南市固定源有害空氣污染物管制暨許可比對系統計畫","posted":"2026-12-16","date":"2026-12-17","budgetTWD":19870000,"due":"2027-01-19T09:00:00+08:00","opening":"2027-01-19T14:00:00+08:00","electronicCollection":true,"electronicSubmission":false,"source":"https://www.tainan.gov.tw/News_Content2.aspx?n=4962&s=8851751"},"after":{"page":"8853642","agency":"3.95.15","case":"11531217","title":"116年度臺南市固定源有害空氣污染物管制暨許可比對系統計畫","posted":"2026-12-28","date":"2026-12-29","budgetTWD":19870000,"due":"2027-01-21T09:00:00+08:00","opening":"2027-01-21T14:00:00+08:00","electronicCollection":true,"electronicSubmission":false,"revision":"01","originalDate":"115/12/17","filesChanged":true,"items":["工作內容說明書"],"refresh":"electronic-collectors","earlier":"withdraw-quote-or-correct","source":"https://www.tainan.gov.tw/News_Content2.aspx?n=4962&s=8853642"},"hours":48,"delta":{"due":true,"opening":true,"budget":false,"files":true},"refresh":"electronic-collectors","earlier":"withdraw-quote-or-correct","snapshot":"2026-12-31","headlineWouldMiss":false,"topic":{"en":"Stationary sources and permit checks","zh":"固定污染源與許可比對","items":["Statement of work"]},"trials":{"original":{"query":"11531217 original deadline","pages":["8851751"],"id":"qr_ffa6f0cbd9f24973a61c3db7","cite":"sha256-290814f413e65946f7b13c7da66510aa694133ce13e7675cae4c2e234cd38dce","old":{"verdict":"unresolved","reason":"missing-correction"},"download":{"verdict":"unresolved","reason":"missing-correction"}},"revision":{"query":"11531217 amendment download","pages":["8853642"],"id":"qr_1f8bba826df748fab11d397d","cite":"sha256-d4aee29db23e91508f41ddb29f9f88d289d73802a659d00e8fb8624ab20880f2","old":{"verdict":"unresolved","reason":"missing-baseline"},"download":{"verdict":"supported","pages":["8853642"],"reason":"checked-fields"}},"pair":{"query":"11531217 deadline","pages":["8851751","8853642"],"id":"qr_6b3a918251314d968041d8f9","cite":"sha256-c8d0609ebe940eacf9b535a2ab0939559983c9fb3c89bf3a1bffdbb92ec2e888","old":{"verdict":"contradicted","pages":["8851751","8853642"],"reason":"checked-fields"},"download":{"verdict":"supported","pages":["8853642"],"reason":"checked-fields"}},"both-projects":{"query":"amendment download","pages":["8853642","8853423"],"id":"qr_e539f1dda9454a9a87bd1c9d","cite":"sha256-2dce7dcd003403bbaa8d02b00066e3e4406c073aa808c6a26bf387f6237d629c","old":{"verdict":"unresolved","reason":"other-tender"},"download":{"verdict":"unresolved","reason":"other-tender"}},"absent":{"query":"unlistedformappendix","pages":[],"id":"qr_be1566554e1f4ff291f8c8c9","cite":"sha256-67a730092f8fbe0340a86ca305748dac51e1a6f153ee95998f217a3c16de38ed","old":{"verdict":"unresolved","reason":"missing-correction"},"download":{"verdict":"unresolved","reason":"missing-correction"}}}}],"pin":{"sha256":"2a48b58d21d22e3803eecdbb228bc8c4c6bb66436d8e5b53c4cd581f4b8029a6","stateRoot":"sha256-4b0616d1758fb35e81c3b929cf88de36616b77905494f8c84ab771df185b99e2"}};
+const $ = id => document.getElementById(id)
+let en = location.hash === '#en'
+let index=0, mode='pair', done=[new Set(),new Set()]
+const t = (z,e) => en ? e : z
+const esc = x => String(x).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
+function anchor(row,caption) {
+  return '<a rel="noreferrer noopener" href="'+esc(row.source)+'" target="_blank">'+esc(caption)+'</a>'
+}
+function stamp(iso) {
+  return '<time datetime="'+esc(iso)+'">'+iso.slice(0,10).replaceAll('-','/')+'</time> <time>'+iso.slice(11,16)+'</time>'
+}
+function progress() {
+  const n=done[index].size, total=$('checks').querySelectorAll('input').length
+  $('progressText').textContent=t('勾選 '+n+' / '+total+' 項，僅本次保留',n+' / '+total+' ticked for this session')
+}
+function render() {
+  const data=DB.cases[index], {before:a,after:b,topic,delta,hours}=data
+  const title=t('招標更正核對單','Tender revision check')
+  document.documentElement.lang=en?'en':'zh-Hant'
+  document.title=title+' · '+b.case
+  $('mast').textContent=title
+  $('dateline').textContent=t('臺南市公開公告　截至 2026/12/31','Tainan City · 31 Dec 2026 snapshot')
+  $('language').textContent=t('English','繁中')
+  $('language').lang=t('en','zh-Hant')
+  $('printname').textContent=t('列印本案','Print case')
+  $('print').setAttribute('aria-label',$('printname').textContent)
+  $('cases').setAttribute('aria-label',t('選擇標案','Choose a tender'))
+  $('cases').innerHTML=DB.cases.map(({after,topic},i)=>'<button type="button" data-id="'+i+'" aria-pressed="'+(index===i)+'"><span>'+
+      esc(t(topic.zh,topic.en))+'</span><small>'+after.case+'</small></button>').join('')
+  const head=delta.due
+    ? t('截標延後 '+hours/24+' 天，<mark>工作內容說明書也有改</mark>。','Two more days to file. <mark>The scope document changed.</mark>')
+    : t('截標日沒變，<mark>兩份表件要重查</mark>。','Same deadline. <mark>Two forms to recheck.</mark>')
+  const explanation=delta.due
+    ? t('原訂 1 月 19 日收件，改為 1 月 21 日上午 9 時截止。已電子領標的廠商，請重新下載文件。','Bids are now due at 09:00 on 21 January instead of 19 January. The agency asks previous electronic recipients to download the documents again.')
+    : t('預算和收件時間都維持原訂。更正公告仍請已電子領標的廠商重新下載文件。','The budget and submission time stayed the same. The agency still asks previous electronic recipients to download the documents again.')
+  const row=(label,x,y,change,note='')=>'<tr><th scope="row">'+label+'</th><td>'+x+'</td><td class="'+(change?'changed':'')+'">'+y+(note?'<em>'+note+'</em>':'')+'</td></tr>'
+  const cash=v=>'<span class="num">'+v.toLocaleString('en-US')+'</span>'
+  const sourceA=t('原公告','Original'),sourceB=t('更正第 01 號','Revision 01')
+  const tab='<table><thead><tr><th scope="col">'+t('核對項目','Field')+'</th><th scope="col">'+anchor(a,sourceA)+'</th><th scope="col">'+anchor(b,sourceB)+'</th></tr></thead><tbody>'+
+    row(t('公告日','Notice date'),a.date.replaceAll('-','/'),b.date.replaceAll('-','/'),false)+
+    row(t('截標','Bids due'),stamp(a.due),stamp(b.due),delta.due,delta.due?t('延後 48 小時','48 hours later'):t('時間未變','Unchanged'))+
+    row(t('開標','Opening'),stamp(a.opening),stamp(b.opening),delta.opening)+
+    row(t('預算（元）','Budget (TWD)'),cash(a.budgetTWD),cash(b.budgetTWD),delta.budget)+
+    row(t('電子投標','Online filing'),t('不提供','Unavailable'),t('不提供','Unavailable'),false)+'</tbody></table>'
+  const tasks=[
+    t('已電子領標者，重新下載文件並標明版本。','If you already collected documents online, download the revised set and label it.'),
+    ...b.items.map((item,i)=>t('核對「'+item+'」。','Check the '+topic.items[i].replace(/^(Affidavit|Statement)/,s=>s.toLowerCase())+'.')),
+    delta.due ? t('將截標、開標行事曆改到 1 月 21 日。','Move both calendar reminders to 21 January.')
+              : t('保留 1 月 14 日上午 9 時的收件期限。','Keep the 14 January, 09:00 filing deadline.')
+  ]
+  const tasklist=tasks.map((v,i)=>'<label class="check"><input type="checkbox" data-item="'+i+'" '+(done[index].has(i)?'checked':'')+'><span>'+esc(v)+'</span></label>').join('')
+  const note=t('表中使用公告內日期。市府網頁另標示原件於 '+a.posted.slice(5).replace('-','/')+'、更正於 '+b.posted.slice(5).replace('-','/')+' 刊登。可線上領標，本案不提供電子投標。',
+    'The table uses the dates inside the notices. The city posted the pages on '+a.posted+' and '+b.posted+'. Online collection does not enable online filing.')
+  $('brief').innerHTML='<div class="issuer">'+t('臺南市政府環境保護局　','Tainan Environmental Protection Bureau · ')+b.case+'　'+
+    esc(t(b.title,topic.en))+'</div><h1>'+head+'</h1><p class="lead">'+explanation+'</p>'+
+    '<div class="split"><section><div class="kicker"><h2>'+t('公告前後對照','Two notices side by side')+'</h2><small>'+t('臺灣時間・新臺幣','Taipei time · UTC+08:00')+'</small></div>'+tab+
+    '<p class="caption">'+note+'</p></section>'+
+    '<section class="sheet"><h2>'+t('建議核對清單','Suggested handoff checks')+'</h2><div id="checks">'+tasklist+'</div>'+
+    '<div class="progress"><span id="progressText" aria-live="polite"></span><button id="reset">'+t('清除勾選','Clear checks')+'</button></div>'+
+    '<p class="early"><b>'+t('更正公告刊登前已投標或交郵？','Filed or mailed before the correction was posted?')+'</b>'+
+    t('機關允許撤回報價或更正相關內容。若要辦理，請先向機關確認方式。','The notice allows withdrawal of the quotation or correction of relevant material. Confirm the procedure with the agency.')+
+    '</p></section></div>'+
+    '<div class="source"><span>'+t('資料來源','City sources')+'</span>'+anchor(a,t('市府原公告','Original notice'))+anchor(b,t('更正公告及附加說明','Correction and notes'))+
+    '<span class="right">'+t('僅核對公開公告，未取得領標附件。','Public notices only. Bid files were not inspected.')+'</span></div>'+
+    '<div class="printOnly">'+t('資料來源　臺南市政府環境保護局，案號 ','Tainan EPB, case ')+b.case+'<br>'+sourceA+'　'+esc(a.source)+'<br>'+sourceB+'　'+esc(b.source)+'<br>'+
+    t('僅核對公開公告，未取得領標附件。','Public notices only. Bid files were not inspected.')+'</div>'
+  progress()
+  $('reset').onclick=()=>{done[index].clear();$('checks').querySelectorAll('input').forEach(c=>c.checked=false);progress()}
+  $('checks').onchange=e=>{
+    if(!e.target.matches('input')) return
+    const i=+e.target.dataset.item
+    if(e.target.checked) done[index].add(i); else done[index].delete(i)
+    progress()
+  }
+  const labels={pair:t('同案兩版','Both notices'),original:t('只查到原公告','Original alone'),
+    revision:t('只查到更正','Revision alone'),'both-projects':t('混入另一案','Mixed tenders'),absent:t('沒有命中資料','Empty search')}
+  $('lab').innerHTML='<div class="lab-top"><div><h2>'+t('只給 AI 舊公告，會漏掉什麼？','What if an agent only finds the old notice?')+
+    '</h2><p class="intro">'+t('切換查詢結果，看看哪些問題仍有證據可以回答。','Change the search results to see which claims the evidence supports.')+'</p></div>'+
+    '<label>'+t('查到的資料','Retrieved evidence')+'<select id="trial">'+Object.entries(labels).map(([k,v])=>'<option value="'+k+'" '+(mode===k?'selected':'')+'>'+v+'</option>').join('')+
+    '</select></label></div><div id="answer" class="answer" aria-live="polite"></div><details><summary>'+t('查看這次查詢的驗證紀錄','Inspect the recorded query')+
+    '</summary><div id="receipts"></div></details>'
+  $('trial').onchange=e=>{mode=e.target.value;showEvidence()}
+  showEvidence()
+  $('foot').innerHTML=t('本例依臺南市政府環境保護局原公告與第 01 號更正整理，含 AI 協作與編者建議。實際投標前，請至','This AI-assisted example compares the first two notices published by Tainan’s Environmental Protection Bureau. Check the ')+
+    '<a href="https://web.pcc.gov.tw/" target="_blank" rel="noopener noreferrer">'+t('政府電子採購網','official procurement site')+'</a>'+
+    t('確認有無後續異動，並核對正式招標文件。',' for later changes and review the official tender files before acting.')+' '+
+    '<a href="https://www.tainan.gov.tw/cp.aspx?n=13612" target="_blank" rel="noopener noreferrer">'+t('市府資料使用說明','City reuse notice')+'</a>'
+}
+function showEvidence() {
+  const item=DB.cases[index],r=item.trials[mode]
+  const unavailable={
+    'other-tender':t('結果混有另一案，先核對機關代碼與完整案號。','Two tender IDs are present. Separate by agency and full tender ID.'),
+    'missing-baseline':t('只有更正版，缺少原公告，無法做雙版本比對。','This comparison requires the original record as well.'),
+    'missing-correction':mode==='absent'?t('沒有查到可用資料。','No evidence was returned.'):t('只有原公告，沒辦法判斷後來改了什麼。','The original alone cannot establish what changed.')
+  }
+  const left = item.delta.due?t('原期限已變更，改為 1 月 21 日上午 9 時。','No. It moved to 21 January at 09:00.'):
+    t('仍為 1 月 14 日上午 9 時。','Yes. It stays at 09:00 on 14 January.')
+  const right=t('要。更正公告在附加說明中明列重新下載的要求。','Yes. The correction asks earlier electronic recipients to download again.')
+  const part=(q,rec,good)=>'<div><strong>'+q+'</strong><b class="'+(rec.verdict==='unresolved'?'':'good')+'">'+
+    (rec.verdict==='unresolved'?t('證據不足','Insufficient evidence'):good)+'</b>'+
+    (rec.verdict==='unresolved'?unavailable[rec.reason]:t('依據市府頁面 ','City page IDs ')+rec.pages.join(' / '))+'</div>'
+  $('answer').innerHTML=part(t('原訂截標日仍適用嗎？','Does the old deadline stand?'),r.old,left)+
+    part(t('已電子領標者要重新下載嗎？','Download again if already collected online?'),r.download,right)
+  const line = ['Query   '+r.query,'Hits    '+r.pages.length,'Receipt '+r.id,'Cite    '+r.cite,'Pack    '+DB.pin.sha256,'Root    '+DB.pin.stateRoot]
+  $('receipts').innerHTML='<code>'+esc(line.join('\n'))+'</code><p>'+
+    t('這是封存的 Knolo 查詢結果。驗證只檢查資料與查詢能否重現，答案還須依公告原文判讀。本頁切換不連網。',
+      'This page uses recorded Knolo results offline. A receipt checks replay and integrity. The conclusions still depend on the notices and the review rules.')+'</p>'
+}
+$('cases').onclick=e=>{
+  const b=e.target.closest('button')
+  if(!b) return
+  index=+b.dataset.id;render()
+  $('cases').querySelectorAll('button')[index].focus({preventScroll:true})
+}
+$('print').onclick=()=>window.print()
+$('language').onclick=()=>{en=!en;render()}
+render()
+
+</script>
+</body></html>
